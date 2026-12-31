@@ -1,0 +1,19 @@
+{
+  "name": "zone-finder",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zone Finder - Arabic (RTL) delivery shipment & zone management web app",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js",
+    "lint": "node --check server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
